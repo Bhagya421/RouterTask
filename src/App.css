@@ -1,0 +1,12 @@
+nav{
+  padding: 10px;
+  background-color: rgba(213, 206, 194, 0.881);
+  color: rgb(52, 52, 52);
+  margin: 5px;
+  text-align: center;
+}
+
+body{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
